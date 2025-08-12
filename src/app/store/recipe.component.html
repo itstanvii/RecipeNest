@@ -1,0 +1,41 @@
+<!-- <div class="card h-100">
+  <img
+    [src]="recipe.src"
+    alt="{{ recipe.recipeName }}"
+    class="card-img-top img-fluid"
+    style="height: 200px; object-fit: cover"
+  />
+
+  <div class="card-body">
+    <h5 class="card-title">{{ recipe.recipeName }}</h5>
+    <h6 class="card-subtitle mb-2 text-muted">{{ recipe.ingredients }}</h6>
+    <p class="card-text">{{ recipe.description }}</p>
+  </div>
+</div> -->
+
+<!-- <button class="btn btn-sm btn-danger" (click)="deleteProduct(recipe.id)">
+    Delete
+  </button> -->
+
+<div class="card h-100">
+  <img
+    [src]="recipe.src"
+    alt="{{ recipe.recipeName }}"
+    class="card-img-top img-fluid"
+    style="height: 200px; object-fit: cover"
+  />
+
+  <div class="card-body">
+    <h5 class="card-title">{{ recipe.recipeName }}</h5>
+    <h6 class="card-subtitle mb-2 text-muted">{{ recipe.ingredients }}</h6>
+    <button class="see-more-btn" *ngIf="!seeMore" (click)="update()">
+      See More
+    </button>
+    <button class="see-more-btn" *ngIf="seeMore" (click)="update()">
+      See Less
+    </button>
+    <div *ngIf="seeMore">
+      <p class="card-text">{{ recipe.description }}</p>
+    </div>
+  </div>
+</div>

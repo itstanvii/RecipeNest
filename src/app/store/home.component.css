@@ -1,0 +1,4 @@
+.card-img-top {
+  height: 200px; /* or any fixed height you prefer */
+  object-fit: cover; /* ensures the image fills the area without distortion */
+}

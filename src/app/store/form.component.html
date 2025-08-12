@@ -1,0 +1,57 @@
+<nav-bar></nav-bar>
+
+<div class="container mt-5 mb-5">
+  <form
+    novalidate
+    #form="ngForm"
+    (ngSubmit)="save(form)"
+    class="p-4 bg-light rounded shadow"
+  >
+    <div class="form-group">
+      <label>Recipe Name</label>
+      <input
+        class="form-control"
+        name="recipeName"
+        [(ngModel)]="product.recipeName"
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="cuisine">Cuisine</label>
+      <select
+        class="form-control"
+        name="cuisine"
+        [(ngModel)]="product.cuisine"
+        required
+      >
+        <option value="" disabled selected>Select a cuisine</option>
+        <option value="NorthIndia">NorthIndia</option>
+        <option value="SouthIndia">SouthIndia</option>
+        <option value="Chinese">Chinese</option>
+        <option value="Maharashtrian">Maharashtrian</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Ingredients</label>
+      <textarea
+        class="form-control"
+        name="ingredients"
+        [(ngModel)]="product.ingredients"
+      ></textarea>
+    </div>
+    <div class="form-group">
+      <label>Description</label>
+      <textarea
+        class="form-control"
+        name="description"
+        [(ngModel)]="product.description"
+      ></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary mr-2">Save</button>
+    <button type="reset" class="btn btn-secondary" routerLink="/home">
+      Cancel
+    </button>
+  </form>
+</div>
